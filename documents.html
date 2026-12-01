@@ -1138,9 +1138,8 @@ document.querySelectorAll('#tokenNav .nav-link, #tokenNav .dropdown-item').forEa
       previewContent.appendChild(image);
     } else if (mime === 'application/pdf' || extension === 'pdf' || mime.startsWith('text/')) {
       const frame = document.createElement('iframe');
-      frame.src = file.previewOnly ? `${file.href}#toolbar=0&navpanes=0&scrollbar=0` : file.href;
+      frame.src = file.previewOnly ? `${file.href}#toolbar=0&navpanes=0` : file.href;
       frame.title = `Xem trước ${file.name}`;
-      if (file.previewOnly) frame.style.pointerEvents = 'none';
       previewContent.appendChild(frame);
     } else {
       const message = document.createElement('p');
